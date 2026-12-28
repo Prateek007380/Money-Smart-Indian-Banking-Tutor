@@ -1,0 +1,268 @@
+{
+  "total_questions": 20,
+  "top_k": 5,
+  "hits": 20,
+  "retrieval_hit_rate": 1.0,
+  "details": [
+    {
+      "id": 1,
+      "question": "Do I need to enter my UPI PIN to receive money?",
+      "expected_category": "upi_safety",
+      "top_categories": [
+        "upi_safety",
+        "upi_safety",
+        "upi_safety",
+        "upi_safety",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 2,
+      "question": "Someone asked me to install AnyDesk for KYC update. Is it safe?",
+      "expected_category": "upi_safety",
+      "top_categories": [
+        "statements_and_cheques",
+        "savings_and_transfers",
+        "upi_safety",
+        "loans_and_fees",
+        "fraud_reporting"
+      ],
+      "hit": true
+    },
+    {
+      "id": 3,
+      "question": "Within how many days should I report an unauthorized bank transaction for zero liability?",
+      "expected_category": "fraud_reporting",
+      "top_categories": [
+        "fraud_reporting",
+        "upi_safety",
+        "upi_safety",
+        "upi_safety",
+        "loans_and_fees"
+      ],
+      "hit": true
+    },
+    {
+      "id": 4,
+      "question": "What is the national helpline number to report cyber financial fraud in India?",
+      "expected_category": "fraud_reporting",
+      "top_categories": [
+        "fraud_reporting",
+        "upi_safety",
+        "statements_and_cheques",
+        "loans_and_fees",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 5,
+      "question": "What is the maximum daily P2P transaction limit on UPI?",
+      "expected_category": "upi_safety",
+      "top_categories": [
+        "fraud_reporting",
+        "upi_safety",
+        "statements_and_cheques",
+        "upi_safety",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 6,
+      "question": "What is the per-transaction limit for UPI Lite?",
+      "expected_category": "upi_safety",
+      "top_categories": [
+        "upi_safety",
+        "general",
+        "fraud_reporting",
+        "statements_and_cheques",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 7,
+      "question": "How much of my bank deposit is insured by DICGC?",
+      "expected_category": "deposit_insurance",
+      "top_categories": [
+        "deposit_insurance",
+        "statements_and_cheques",
+        "savings_and_transfers",
+        "fraud_reporting",
+        "upi_safety"
+      ],
+      "hit": true
+    },
+    {
+      "id": 8,
+      "question": "When was the DICGC deposit insurance limit increased to Rs 5 lakh?",
+      "expected_category": "deposit_insurance",
+      "top_categories": [
+        "deposit_insurance",
+        "statements_and_cheques",
+        "savings_and_transfers",
+        "upi_safety",
+        "upi_safety"
+      ],
+      "hit": true
+    },
+    {
+      "id": 9,
+      "question": "Are fixed deposits and recurring deposits covered by DICGC?",
+      "expected_category": "deposit_insurance",
+      "top_categories": [
+        "deposit_insurance",
+        "statements_and_cheques",
+        "loans_and_fees",
+        "deposit_insurance",
+        "loans_and_fees"
+      ],
+      "hit": true
+    },
+    {
+      "id": 10,
+      "question": "Are inter-bank deposits covered by DICGC insurance?",
+      "expected_category": "deposit_insurance",
+      "top_categories": [
+        "deposit_insurance",
+        "fraud_reporting",
+        "statements_and_cheques",
+        "deposit_insurance",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 11,
+      "question": "Do banks charge a prepayment penalty on floating-rate home loans for individuals?",
+      "expected_category": "loans_and_fees",
+      "top_categories": [
+        "loans_and_fees",
+        "loans_and_fees",
+        "deposit_insurance",
+        "loans_and_fees",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 12,
+      "question": "What is a Key Fact Statement (KFS) in digital lending?",
+      "expected_category": "loans_and_fees",
+      "top_categories": [
+        "loans_and_fees",
+        "upi_safety",
+        "statements_and_cheques",
+        "loans_and_fees",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 13,
+      "question": "Does a BSBDA basic savings account require a minimum balance?",
+      "expected_category": "loans_and_fees",
+      "top_categories": [
+        "loans_and_fees",
+        "upi_safety",
+        "loans_and_fees",
+        "statements_and_cheques",
+        "upi_safety"
+      ],
+      "hit": true
+    },
+    {
+      "id": 14,
+      "question": "Can banks charge compounding penal interest on overdue EMIs?",
+      "expected_category": "loans_and_fees",
+      "top_categories": [
+        "loans_and_fees",
+        "loans_and_fees",
+        "loans_and_fees",
+        "deposit_insurance",
+        "deposit_insurance"
+      ],
+      "hit": true
+    },
+    {
+      "id": 15,
+      "question": "What are the charges for online NEFT from a savings account?",
+      "expected_category": "loans_and_fees",
+      "top_categories": [
+        "loans_and_fees",
+        "fraud_reporting",
+        "statements_and_cheques",
+        "statements_and_cheques",
+        "statements_and_cheques"
+      ],
+      "hit": true
+    },
+    {
+      "id": 16,
+      "question": "What does Opening Balance mean on a bank statement?",
+      "expected_category": "statements_and_cheques",
+      "top_categories": [
+        "statements_and_cheques",
+        "statements_and_cheques",
+        "upi_safety",
+        "savings_and_transfers",
+        "loans_and_fees"
+      ],
+      "hit": true
+    },
+    {
+      "id": 17,
+      "question": "What is the difference between Debit and Credit in a bank statement?",
+      "expected_category": "statements_and_cheques",
+      "top_categories": [
+        "statements_and_cheques",
+        "loans_and_fees",
+        "loans_and_fees",
+        "statements_and_cheques",
+        "fraud_reporting"
+      ],
+      "hit": true
+    },
+    {
+      "id": 18,
+      "question": "What is an IFSC code and how many characters does it have?",
+      "expected_category": "statements_and_cheques",
+      "top_categories": [
+        "loans_and_fees",
+        "savings_and_transfers",
+        "loans_and_fees",
+        "statements_and_cheques",
+        "deposit_insurance"
+      ],
+      "hit": true
+    },
+    {
+      "id": 19,
+      "question": "For how many months is an Indian cheque valid from its date?",
+      "expected_category": "statements_and_cheques",
+      "top_categories": [
+        "statements_and_cheques",
+        "statements_and_cheques",
+        "deposit_insurance",
+        "loans_and_fees",
+        "upi_safety"
+      ],
+      "hit": true
+    },
+    {
+      "id": 20,
+      "question": "What does drawing two parallel lines on a cheque (Account Payee) do?",
+      "expected_category": "statements_and_cheques",
+      "top_categories": [
+        "statements_and_cheques",
+        "statements_and_cheques",
+        "loans_and_fees",
+        "loans_and_fees",
+        "upi_safety"
+      ],
+      "hit": true
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": "npci_upi_howto_01",
+    "title": "How to Set Up and Use UPI Safely Step-by-Step",
+    "source_name": "National Payments Corporation of India (NPCI) - UPI User Guide",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/product-overview",
+    "published_date": "2024-08-08",
+    "category": "upi_safety",
+    "content": "To set up and use UPI: (1) Install an official UPI app (such as BHIM or your bank's mobile app) on the phone with your bank-registered SIM card. (2) Verify your mobile number via SMS and select your bank account. (3) Set your 4- or 6-digit UPI PIN using the last 6 digits and expiry date of your debit card (or Aadhaar OTP where supported). (4) To pay someone, scan their QR code or enter their UPI ID/mobile number, verify the recipient's registered name on screen, enter the amount, and confirm with your UPI PIN. Never enter your UPI PIN to receive money."
+  },
+  {
+    "id": "rbi_transfers_01",
+    "title": "Comparing UPI, IMPS, NEFT, and RTGS Bank Transfers in India",
+    "source_name": "Reserve Bank of India (RBI) - Payment Systems Overview",
+    "source_url": "https://www.rbi.org.in/commonperson/English/Scripts/FAQs.aspx?Id=274",
+    "published_date": "2024-01-10",
+    "category": "savings_and_transfers",
+    "content": "India offers four main digital transfer modes: (1) UPI is instant 24x7 for mobile-to-mobile or QR payments up to Rs 1,00,000 per day. (2) IMPS is instant 24x7 bank-to-bank transfer using account number and IFSC up to Rs 5,00,000. (3) NEFT works 24x7 in half-hourly batches with no minimum/maximum RBI cap and is free online for savings accounts. (4) RTGS is real-time gross settlement for high-value transfers of Rs 2,00,000 and above, available 24x7."
+  }
+]

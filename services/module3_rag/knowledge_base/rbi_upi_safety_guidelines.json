@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rbi_upi_01",
+    "title": "RBI & NPCI UPI Safety and Fraud Prevention Guidelines",
+    "source_name": "Reserve Bank of India (RBI) - Kehta Hai / NPCI UPI Safety",
+    "source_url": "https://www.rbi.org.in/commonperson/English/Scripts/Notification.aspx",
+    "published_date": "2024-01-15",
+    "category": "upi_safety",
+    "content": "UPI PIN is ONLY required to send or debit money from your bank account. You NEVER need to enter your UPI PIN, scan a QR code, or approve a collect request to receive money. If someone sends you a QR code or collect request claiming you will receive a prize, refund, or payment, decline it immediately."
+  },
+  {
+    "id": "rbi_upi_02",
+    "title": "Screen-Sharing App and Remote Access Fraud Warning",
+    "source_name": "RBI BE(A)WARE Booklet on Modus Operandi of Financial Frauds",
+    "source_url": "https://rbidocs.rbi.org.in/rdocs/content/pdfs/BEAWARE07032022.pdf",
+    "published_date": "2022-03-07",
+    "category": "upi_safety",
+    "content": "Never download screen-sharing or remote-access apps (such as AnyDesk, TeamViewer, or QuickSupport) at the request of an unknown caller claiming to be bank customer care or KYC support. Fraudsters use screen-sharing to view your OTPs, UPI PIN prompts, and banking credentials. Always use official bank helpline numbers listed on the back of your debit card or official bank website."
+  },
+  {
+    "id": "rbi_upi_03",
+    "title": "Zero Liability and Reporting Unauthorized Electronic Banking Transactions",
+    "source_name": "RBI Circular DBR.No.Leg.BC.78/09.07.005/2017-18 (Customer Protection)",
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040",
+    "published_date": "2017-07-06",
+    "category": "fraud_reporting",
+    "content": "Under RBI's Customer Protection circular, a customer has zero liability for an unauthorized electronic banking transaction if the fraud is due to bank negligence, or if it is a third-party breach (where neither bank nor customer is at fault) and the customer notifies the bank within 3 working days. Report cyber financial frauds immediately via the National Cyber Crime Helpline 1930 or cybercrime.gov.in and block your account/UPI ID with your bank."
+  },
+  {
+    "id": "npci_upi_04",
+    "title": "NPCI UPI Transaction Limits and UPI Lite Basics",
+    "source_name": "National Payments Corporation of India (NPCI) - UPI Product Guidelines",
+    "source_url": "https://www.npci.org.in/what-we-do/upi/product-overview",
+    "published_date": "2024-08-08",
+    "category": "upi_safety",
+    "content": "Standard person-to-person (P2P) UPI transactions have a general limit of Rs 1,00,000 per day (some banks may set lower limits for first-time users, e.g., Rs 5,000 for the first 24 hours after activating UPI). UPI Lite allows small-value offline-style pinless payments up to Rs 500 per transaction (with a wallet limit of Rs 2,000) for fast everyday purchases."
+  }
+]
