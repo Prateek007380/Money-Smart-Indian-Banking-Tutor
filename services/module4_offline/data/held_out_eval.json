@@ -1,0 +1,102 @@
+[
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Do I need to enter my UPI PIN to get a refund?",
+    "reference_output": "No. Refunds are credited automatically without entering a UPI PIN or scanning a QR code."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is the helpline number to report cyber financial fraud in India?",
+    "reference_output": "Call 1930 (National Cyber Crime Helpline) or report on cybercrime.gov.in immediately."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "How much of my fixed deposit is protected if a bank fails?",
+    "reference_output": "Up to Rs 5 lakh per depositor per bank (combined across savings, FD, RD, and current accounts) is insured by DICGC."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What does CR mean in a passbook?",
+    "reference_output": "CR stands for Credit, meaning money was deposited into your account."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "How many months is a cheque valid from its issue date?",
+    "reference_output": "A cheque is valid for 3 months from the date written on it."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "How many characters are in an IFSC code?",
+    "reference_output": "An IFSC code has 11 characters identifying the bank and branch."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Is there a fee for online NEFT from a savings account?",
+    "reference_output": "No, online NEFT from a savings account is free under RBI rules."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Can a bank charge a prepayment penalty on an individual's floating-rate home loan?",
+    "reference_output": "No, RBI prohibits prepayment penalties on floating-rate individual term loans."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Why should I never install TeamViewer for a KYC caller?",
+    "reference_output": "Screen-sharing apps let fraudsters see your OTPs and steal money from your account."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is the per-transaction limit for UPI Lite?",
+    "reference_output": "UPI Lite supports pinless payments up to Rs 500 per transaction."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is a zero-balance BSBDA account?",
+    "reference_output": "BSBDA is a Basic Savings Bank Deposit Account with no minimum balance requirement."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What does KFS stand for in loans?",
+    "reference_output": "KFS stands for Key Fact Statement, disclosing the APR and all loan fees before signing."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What happens to my credit score if I miss EMIs?",
+    "reference_output": "Missing EMIs lowers your CIBIL credit score and adds bounce and overdue penal charges."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is the purpose of crossing a cheque?",
+    "reference_output": "Crossing a cheque ensures it is deposited into a bank account rather than paid in cash over the counter."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What does DR mean on a bank statement?",
+    "reference_output": "DR stands for Debit, meaning money was withdrawn or paid out of your account."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Is a 24-hour cooling-off or lower limit applied to new UPI users?",
+    "reference_output": "Yes, many banks enforce a lower limit such as Rs 5,000 during the first 24 hours of UPI activation."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is the standard daily P2P UPI limit?",
+    "reference_output": "The general daily P2P UPI limit is Rs 1,00,000 per day, subject to bank-specific rules."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What does Closing Balance show?",
+    "reference_output": "Closing Balance shows the final amount remaining in your account at the end of the statement period."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "Does RBI ever call customers asking for OTPs?",
+    "reference_output": "No. Neither RBI nor any bank ever asks for OTPs, PINs, or passwords."
+  },
+  {
+    "instruction": "You are Money-Smart Banking Tutor at an Indian digital-literacy camp. Answer clearly in simple English using accurate RBI/NPCI/DICGC rules. Never give investment advice.",
+    "input": "What is a Post-Dated Cheque?",
+    "reference_output": "A Post-Dated Cheque carries a future date and can only be cleared on or after that date."
+  }
+]
