@@ -1,0 +1,107 @@
+[
+  {
+    "query": "Can you tell me: what is a BSBDA zero balance savings account?",
+    "product": "savings_account",
+    "scenario": "Asha opened a zero-balance BSBDA account at her local bank branch with Aadhaar e-KYC and pays no minimum balance fee.",
+    "summary": "BSBDA offers basic savings without minimum balance penalties.",
+    "terms_text": "BSBDA stands for Basic Savings Bank Deposit Account. It requires zero minimum balance, allows four free withdrawals a month, and earns regular savings interest."
+  },
+  {
+    "query": "Can you tell me: do I need to enter my UPI PIN to receive money?",
+    "product": "upi_safety",
+    "scenario": "Deepak declined a fake QR code because he knew UPI PIN is only for sending money, never for receiving.",
+    "summary": "Never enter your UPI PIN or scan a QR code to receive money.",
+    "terms_text": "UPI PIN is required strictly to debit money from your account. Receiving money never requires entering a PIN or approving a collect request."
+  },
+  {
+    "query": "For how many months is an Indian bank cheque valid?",
+    "product": "cheques_statements",
+    "scenario": "Rajesh deposited his cheque within 3 months of the issue date so the bank cleared it smoothly.",
+    "summary": "A cheque in India is valid for 3 months from the date written on it.",
+    "terms_text": "Under RBI CTS-2010 rules, a cheque is valid for three months from the date of issue; stale cheques are returned unpaid."
+  },
+  {
+    "query": "Please explain: how is savings account interest calculated in India?",
+    "product": "savings_account",
+    "scenario": "Priya keeps Rs 25,000 in her savings account and earns daily-product interest credited every quarter.",
+    "summary": "Savings interest is calculated on daily closing balance and credited quarterly.",
+    "terms_text": "Under RBI rules, savings account interest is computed on the daily closing balance and credited to the account at quarterly intervals."
+  },
+  {
+    "query": "Can you tell me: what is UPI Lite and what is its transaction limit?",
+    "product": "upi_safety",
+    "scenario": "Neha paid Rs 120 for groceries in two seconds using UPI Lite without entering her UPI PIN.",
+    "summary": "UPI Lite enables fast pinless payments up to Rs 500 per transaction.",
+    "terms_text": "UPI Lite is an on-device wallet for small-value payments up to Rs 500 per transaction and a Rs 2,000 wallet balance limit."
+  },
+  {
+    "query": "Please explain: why do people draw two parallel lines on a cheque?",
+    "product": "cheques_statements",
+    "scenario": "Manoj wrote Account Payee between two parallel lines so the cheque could only go into the recipient's bank account.",
+    "summary": "Crossing a cheque as Account Payee prevents over-the-counter cash withdrawal.",
+    "terms_text": "Drawing two parallel lines on the top-left corner marks a cheque as crossed, ensuring funds are credited only to the payee's bank account."
+  },
+  {
+    "query": "For a first-time user, how is savings account interest calculated in India?",
+    "product": "savings_account",
+    "scenario": "Priya keeps Rs 25,000 in her savings account and earns daily-product interest credited every quarter.",
+    "summary": "Savings interest is calculated on daily closing balance and credited quarterly.",
+    "terms_text": "Under RBI rules, savings account interest is computed on the daily closing balance and credited to the account at quarterly intervals."
+  },
+  {
+    "query": "In Indian banking, are online NEFT transfers free for savings account holders?",
+    "product": "savings_account",
+    "scenario": "Kiran transferred Rs 15,000 to his parents via mobile banking NEFT with zero transaction fee.",
+    "summary": "Online NEFT from savings accounts has zero bank charges under RBI rules.",
+    "terms_text": "RBI mandated that banks shall not levy any charges on savings bank account holders for online NEFT transactions via internet or mobile banking."
+  },
+  {
+    "query": "For a first-time user, is there a prepayment penalty on floating-rate home loans?",
+    "product": "loans_emi",
+    "scenario": "Anita prepaid Rs 1,00,000 toward her floating-rate home loan without paying any foreclosure penalty.",
+    "summary": "Individual floating-rate loans carry zero prepayment or foreclosure penalty.",
+    "terms_text": "Banks and NBFCs cannot charge foreclosure or prepayment penalties on floating-rate term loans sanctioned to individual borrowers."
+  },
+  {
+    "query": "Please explain: what is a Key Fact Statement before taking a loan?",
+    "product": "loans_emi",
+    "scenario": "Vikram reviewed the Key Fact Statement showing the 14 percent APR and processing fee before signing his personal loan.",
+    "summary": "KFS discloses APR, all fees, and loan terms clearly before signing.",
+    "terms_text": "A Key Fact Statement is a mandatory standardized summary showing the Annual Percentage Rate, processing fees, and recovery terms before loan execution."
+  },
+  {
+    "query": "What is a CIBIL score and what is considered a good score?",
+    "product": "loans_emi",
+    "scenario": "Ananya paid all her EMIs on time and maintained a CIBIL score of 780, helping her qualify for a lower home loan interest rate.",
+    "summary": "A CIBIL score ranges from 300 to 900, and 750 or above is considered good.",
+    "terms_text": "A CIBIL score is a 3-digit credit score from 300 to 900. Paying EMIs on time and keeping credit utilization under 30 percent helps maintain a score above 750."
+  },
+  {
+    "query": "Can you tell me: how much money in my bank account is insured by DICGC?",
+    "product": "deposit_insurance",
+    "scenario": "Kavita split her Rs 8 lakh savings across two different banks so each Rs 4 lakh deposit stays within DICGC's Rs 5 lakh cover.",
+    "summary": "DICGC insures deposits up to Rs 5 lakh per depositor per bank.",
+    "terms_text": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) insures principal and interest up to Rs 5,00,000 per depositor per insured bank."
+  },
+  {
+    "query": "For a first-time user, what is a BSBDA zero balance savings account?",
+    "product": "savings_account",
+    "scenario": "Asha opened a zero-balance BSBDA account at her local bank branch with Aadhaar e-KYC and pays no minimum balance fee.",
+    "summary": "BSBDA offers basic savings without minimum balance penalties.",
+    "terms_text": "BSBDA stands for Basic Savings Bank Deposit Account. It requires zero minimum balance, allows four free withdrawals a month, and earns regular savings interest."
+  },
+  {
+    "query": "Can you tell me: how is savings account interest calculated in India?",
+    "product": "savings_account",
+    "scenario": "Priya keeps Rs 25,000 in her savings account and earns daily-product interest credited every quarter.",
+    "summary": "Savings interest is calculated on daily closing balance and credited quarterly.",
+    "terms_text": "Under RBI rules, savings account interest is computed on the daily closing balance and credited to the account at quarterly intervals."
+  },
+  {
+    "query": "Please explain: what is an IFSC code on a cheque or passbook?",
+    "product": "cheques_statements",
+    "scenario": "Pooja entered the 11-character IFSC code SBIN0001234 to send an NEFT transfer to her friend.",
+    "summary": "IFSC is an 11-character code identifying a specific bank branch for transfers.",
+    "terms_text": "The Indian Financial System Code (IFSC) is an 11-character alphanumeric code used by NEFT, RTGS, and IMPS to route electronic payments."
+  }
+]
