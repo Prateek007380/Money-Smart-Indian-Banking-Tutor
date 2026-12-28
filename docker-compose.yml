@@ -1,0 +1,95 @@
+services:
+  mongodb:
+    image: mongo:7
+    restart: unless-stopped
+    volumes:
+      - mongo_data:/data/db
+    networks:
+      - banking_net
+
+  auth_service:
+    build:
+      context: .
+      dockerfile: services/auth_service/Dockerfile
+    env_file: .env
+    environment:
+      - MONGO_URI=mongodb://mongodb:27017
+    depends_on:
+      - mongodb
+    networks:
+      - banking_net
+
+  module1_multimodal:
+    build:
+      context: .
+      dockerfile: services/module1_multimodal/Dockerfile
+    env_file: .env
+    networks:
+      - banking_net
+
+  module2_transformers:
+    build:
+      context: .
+      dockerfile: services/module2_transformers/Dockerfile
+    env_file: .env
+    networks:
+      - banking_net
+
+  module3_rag:
+    build:
+      context: .
+      dockerfile: services/module3_rag/Dockerfile
+    env_file: .env
+    volumes:
+      - chroma_data:/app/services/module3_rag/vector_db
+    networks:
+      - banking_net
+
+  module4_offline:
+    build:
+      context: .
+      dockerfile: services/module4_offline/Dockerfile
+    env_file: .env
+    networks:
+      - banking_net
+
+  api_gateway:
+    build:
+      context: .
+      dockerfile: gateway/Dockerfile
+    env_file: .env
+    environment:
+      - AUTH_SERVICE_URL=http://auth_service:8001
+      - MODULE1_SERVICE_URL=http://module1_multimodal:8002
+      - MODULE2_SERVICE_URL=http://module2_transformers:8003
+      - MODULE3_SERVICE_URL=http://module3_rag:8004
+      - MODULE4_SERVICE_URL=http://module4_offline:8005
+    ports:
+      - "8000:8000"
+    depends_on:
+      - auth_service
+      - module1_multimodal
+      - module2_transformers
+      - module3_rag
+      - module4_offline
+    networks:
+      - banking_net
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    ports:
+      - "80:80"
+    depends_on:
+      - api_gateway
+    networks:
+      - banking_net
+
+volumes:
+  mongo_data:
+  chroma_data:
+
+networks:
+  banking_net:
+    driver: bridge
