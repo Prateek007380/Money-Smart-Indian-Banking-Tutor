@@ -1,0 +1,20 @@
+[
+  {
+    "id": "rbi_cibil_01",
+    "title": "Understanding CIBIL Score and Credit Reports in India",
+    "source_name": "RBI Master Direction on Credit Information Reporting & TransUnion CIBIL",
+    "source_url": "https://www.rbi.org.in/commonperson/English/Scripts/Notification.aspx",
+    "published_date": "2023-10-26",
+    "category": "loans_and_fees",
+    "content": "A CIBIL score is a 3-digit creditworthiness number ranging from 300 to 900. A score of 750 or above is generally considered good by Indian banks and NBFCs for approving home, personal, or education loans at better interest rates. Factors that improve your CIBIL score include paying all loan EMIs and credit card bills on time, keeping credit card utilization below 30 percent, avoiding multiple simultaneous loan applications, and maintaining a healthy mix of secured and unsecured credit."
+  },
+  {
+    "id": "rbi_cibil_02",
+    "title": "Free Annual Credit Report and 30-Day Dispute Resolution (RBI Mandate)",
+    "source_name": "RBI Circular on Strengthening Credit Information Reporting",
+    "source_url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12556",
+    "published_date": "2023-10-26",
+    "category": "loans_and_fees",
+    "content": "Under RBI rules, every Credit Information Company (such as CIBIL, Experian, Equifax, and CRIF High Mark) must provide individuals one free full credit report every calendar year. If there is an error in your credit report, you can raise a dispute, and the lender and credit bureau must resolve it within 30 days; otherwise, RBI mandates compensation of Rs 100 per calendar day of delay."
+  }
+]

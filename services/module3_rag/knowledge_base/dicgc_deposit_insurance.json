@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dicgc_01",
+    "title": "DICGC Deposit Insurance Coverage Limit (Rs 5 Lakh)",
+    "source_name": "Deposit Insurance and Credit Guarantee Corporation (DICGC)",
+    "source_url": "https://www.dicgc.org.in/FD_A-GuideToDepositInsurance.html",
+    "published_date": "2020-02-04",
+    "category": "deposit_insurance",
+    "content": "Each depositor in an insured bank is insured by DICGC up to a maximum of Rs 5,00,000 (Rupees Five Lakh) for both principal and interest amount held by them in the same right and same capacity as on the date of liquidation or cancellation of bank's licence. This limit was raised from Rs 1 lakh to Rs 5 lakh effective February 4, 2020."
+  },
+  {
+    "id": "dicgc_02",
+    "title": "Types of Deposits Covered by DICGC",
+    "source_name": "DICGC Official FAQ - Insured Deposits",
+    "source_url": "https://www.dicgc.org.in/FD_A-GuideToDepositInsurance.html",
+    "published_date": "2023-06-01",
+    "category": "deposit_insurance",
+    "content": "DICGC insures all commercial banks (including local area banks, payments banks, small finance banks, regional rural banks) and cooperative banks functioning in India. Savings accounts, fixed deposits (FDs), current accounts, and recurring deposits (RDs) are covered. Deposits of foreign governments, central/state governments, and inter-bank deposits are not covered."
+  }
+]
