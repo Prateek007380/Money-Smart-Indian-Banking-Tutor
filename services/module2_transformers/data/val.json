@@ -1,0 +1,107 @@
+[
+  {
+    "query": "What is a BSBDA zero balance savings account?",
+    "product": "savings_account",
+    "scenario": "Asha opened a zero-balance BSBDA account at her local bank branch with Aadhaar e-KYC and pays no minimum balance fee.",
+    "summary": "BSBDA offers basic savings without minimum balance penalties.",
+    "terms_text": "BSBDA stands for Basic Savings Bank Deposit Account. It requires zero minimum balance, allows four free withdrawals a month, and earns regular savings interest."
+  },
+  {
+    "query": "Are fixed deposits and recurring deposits covered under DICGC?",
+    "product": "deposit_insurance",
+    "scenario": "Harish confirmed that his savings account, FD, and RD at the same bank are combined under the Rs 5 lakh DICGC limit.",
+    "summary": "Savings, FD, RD, and current accounts are covered up to Rs 5 lakh total.",
+    "terms_text": "DICGC covers savings, fixed, current, and recurring deposits in commercial and cooperative banks up to Rs 5 lakh in the same right and capacity."
+  },
+  {
+    "query": "In Indian banking, should I install AnyDesk if a caller claims to be from my bank?",
+    "product": "upi_safety",
+    "scenario": "Sunita hung up immediately when a fraudster asked her to install AnyDesk for KYC verification.",
+    "summary": "Never install screen-sharing apps for unknown callers claiming to be bank staff.",
+    "terms_text": "Remote-access apps let fraudsters view OTPs and UPI screens. Banks never ask customers to install AnyDesk or TeamViewer for KYC."
+  },
+  {
+    "query": "For a first-time user, how much money in my bank account is insured by DICGC?",
+    "product": "deposit_insurance",
+    "scenario": "Kavita split her Rs 8 lakh savings across two different banks so each Rs 4 lakh deposit stays within DICGC's Rs 5 lakh cover.",
+    "summary": "DICGC insures deposits up to Rs 5 lakh per depositor per bank.",
+    "terms_text": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) insures principal and interest up to Rs 5,00,000 per depositor per insured bank."
+  },
+  {
+    "query": "For a first-time user, do I need to enter my UPI PIN to receive money?",
+    "product": "upi_safety",
+    "scenario": "Deepak declined a fake QR code because he knew UPI PIN is only for sending money, never for receiving.",
+    "summary": "Never enter your UPI PIN or scan a QR code to receive money.",
+    "terms_text": "UPI PIN is required strictly to debit money from your account. Receiving money never requires entering a PIN or approving a collect request."
+  },
+  {
+    "query": "Can you tell me: why do people draw two parallel lines on a cheque?",
+    "product": "cheques_statements",
+    "scenario": "Manoj wrote Account Payee between two parallel lines so the cheque could only go into the recipient's bank account.",
+    "summary": "Crossing a cheque as Account Payee prevents over-the-counter cash withdrawal.",
+    "terms_text": "Drawing two parallel lines on the top-left corner marks a cheque as crossed, ensuring funds are credited only to the payee's bank account."
+  },
+  {
+    "query": "Is there a prepayment penalty on floating-rate home loans?",
+    "product": "loans_emi",
+    "scenario": "Anita prepaid Rs 1,00,000 toward her floating-rate home loan without paying any foreclosure penalty.",
+    "summary": "Individual floating-rate loans carry zero prepayment or foreclosure penalty.",
+    "terms_text": "Banks and NBFCs cannot charge foreclosure or prepayment penalties on floating-rate term loans sanctioned to individual borrowers."
+  },
+  {
+    "query": "Please explain: what does Debit and Credit mean in a bank statement?",
+    "product": "cheques_statements",
+    "scenario": "Geeta saw a Rs 500 Debit for her electricity bill and a Rs 12,000 Credit for her salary.",
+    "summary": "Debit means money leaving your account; Credit means money entering your account.",
+    "terms_text": "In a bank statement, Debit (DR) records withdrawals or payments going out, while Credit (CR) records deposits or refunds coming in."
+  },
+  {
+    "query": "Can you tell me: what is an IFSC code on a cheque or passbook?",
+    "product": "cheques_statements",
+    "scenario": "Pooja entered the 11-character IFSC code SBIN0001234 to send an NEFT transfer to her friend.",
+    "summary": "IFSC is an 11-character code identifying a specific bank branch for transfers.",
+    "terms_text": "The Indian Financial System Code (IFSC) is an 11-character alphanumeric code used by NEFT, RTGS, and IMPS to route electronic payments."
+  },
+  {
+    "query": "In Indian banking, for how many months is an Indian bank cheque valid?",
+    "product": "cheques_statements",
+    "scenario": "Rajesh deposited his cheque within 3 months of the issue date so the bank cleared it smoothly.",
+    "summary": "A cheque in India is valid for 3 months from the date written on it.",
+    "terms_text": "Under RBI CTS-2010 rules, a cheque is valid for three months from the date of issue; stale cheques are returned unpaid."
+  },
+  {
+    "query": "Can you tell me: where should I report a UPI fraud in India?",
+    "product": "upi_safety",
+    "scenario": "Arjun called helpline 1930 within 20 minutes of an unauthorized UPI debit and froze the transaction.",
+    "summary": "Report cyber financial fraud immediately on helpline 1930 or cybercrime.gov.in.",
+    "terms_text": "Report unauthorized digital transactions immediately to your bank and call National Cyber Crime Helpline 1930 to qualify for RBI zero-liability protection."
+  },
+  {
+    "query": "Can you tell me: is there a prepayment penalty on floating-rate home loans?",
+    "product": "loans_emi",
+    "scenario": "Anita prepaid Rs 1,00,000 toward her floating-rate home loan without paying any foreclosure penalty.",
+    "summary": "Individual floating-rate loans carry zero prepayment or foreclosure penalty.",
+    "terms_text": "Banks and NBFCs cannot charge foreclosure or prepayment penalties on floating-rate term loans sanctioned to individual borrowers."
+  },
+  {
+    "query": "In Indian banking, is there a prepayment penalty on floating-rate home loans?",
+    "product": "loans_emi",
+    "scenario": "Anita prepaid Rs 1,00,000 toward her floating-rate home loan without paying any foreclosure penalty.",
+    "summary": "Individual floating-rate loans carry zero prepayment or foreclosure penalty.",
+    "terms_text": "Banks and NBFCs cannot charge foreclosure or prepayment penalties on floating-rate term loans sanctioned to individual borrowers."
+  },
+  {
+    "query": "For a first-time user, why do people draw two parallel lines on a cheque?",
+    "product": "cheques_statements",
+    "scenario": "Manoj wrote Account Payee between two parallel lines so the cheque could only go into the recipient's bank account.",
+    "summary": "Crossing a cheque as Account Payee prevents over-the-counter cash withdrawal.",
+    "terms_text": "Drawing two parallel lines on the top-left corner marks a cheque as crossed, ensuring funds are credited only to the payee's bank account."
+  },
+  {
+    "query": "In Indian banking, are fixed deposits and recurring deposits covered under DICGC?",
+    "product": "deposit_insurance",
+    "scenario": "Harish confirmed that his savings account, FD, and RD at the same bank are combined under the Rs 5 lakh DICGC limit.",
+    "summary": "Savings, FD, RD, and current accounts are covered up to Rs 5 lakh total.",
+    "terms_text": "DICGC covers savings, fixed, current, and recurring deposits in commercial and cooperative banks up to Rs 5 lakh in the same right and capacity."
+  }
+]

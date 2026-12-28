@@ -1,0 +1,66 @@
+{
+  "device": "cpu",
+  "vocab_size": 493,
+  "encoder_only": {
+    "final_train_loss": 0.0003,
+    "final_val_loss": 0.0004,
+    "test_accuracy": 1.0,
+    "history": [
+      {
+        "epoch": 16,
+        "train_loss": 0.0005,
+        "val_loss": 0.0005
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.0004,
+        "val_loss": 0.0005
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.0004,
+        "val_loss": 0.0004
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.0004,
+        "val_loss": 0.0004
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.0003,
+        "val_loss": 0.0004
+      }
+    ]
+  },
+  "decoder_only": {
+    "final_train_loss": 0.1366,
+    "final_val_loss": 0.1519,
+    "perplexity_proxy": 1.16,
+    "sampling_tests": [
+      {
+        "temperature": 0.5,
+        "top_k": 10,
+        "top_p": 0.8,
+        "generated_text": "upi <unk> : sunita hung up immediately when a fraudster asked her to install anydesk for kyc verification ."
+      },
+      {
+        "temperature": 0.8,
+        "top_k": 20,
+        "top_p": 0.9,
+        "generated_text": "upi <unk> : sunita hung up immediately when a fraudster asked her to install anydesk for kyc verification ."
+      },
+      {
+        "temperature": 1.1,
+        "top_k": 40,
+        "top_p": 0.95,
+        "generated_text": "upi <unk> : sunita hung up immediately when a fraudster asked her to install anydesk for kyc verification ."
+      }
+    ]
+  },
+  "encoder_decoder": {
+    "final_train_loss": 0.0143,
+    "final_val_loss": 0.0083,
+    "test_token_overlap_f1": 1.0
+  }
+}
