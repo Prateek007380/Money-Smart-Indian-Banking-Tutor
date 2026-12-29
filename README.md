@@ -70,3 +70,8 @@ The React + Vite frontend is exposed on port `80` and routes `/auth/*` and `/api
 - [Architecture Overview](docs/ARCHITECTURE.md) — Service map, JWT flow, storage backends, and deployment layout.
 - [Testing & Verification](docs/TESTING.md) — Running `pytest`, health checks, and frontend builds.
 - [Local Setup & Troubleshooting](docs/TROUBLESHOOTING.md) — Fixes for common Windows, `.venv`, Gemini, and Ollama issues.
+- [Configuration & Deployment](docs/CONFIGURATION.md) — Environment variables, Docker vs local comparison, and frontend scripts.
+- [Knowledge Base Catalog](docs/KNOWLEDGE_BASE.md) — Bundled RBI, NPCI, and DICGC reference sources for Module 3 RAG.
+- [Frontend Guide](docs/FRONTEND_GUIDE.md) — Workspace navigation tabs, components, and UI safety features.
+- [Evaluation Metrics](docs/EVALUATION_METRICS.md) — Recorded evaluation metrics for Modules 2, 3, and 4.
+- [Changelog](CHANGELOG.md) — Version notes.
