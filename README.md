@@ -64,3 +64,9 @@ The React + Vite frontend is exposed on port `80` and routes `/auth/*` and `/api
 - Never requests or exposes UPI PINs, OTPs, CVVs, or passwords.
 - Uses synthetic demo accounts and synthetic bank statements only.
 - Produces no investment or stock-picking advice.
+
+## Documentation
+- [API Reference](docs/API_REFERENCE.md) — Endpoints, roles, and request summaries for the Gateway and Modules 1–4.
+- [Architecture Overview](docs/ARCHITECTURE.md) — Service map, JWT flow, storage backends, and deployment layout.
+- [Testing & Verification](docs/TESTING.md) — Running `pytest`, health checks, and frontend builds.
+- [Local Setup & Troubleshooting](docs/TROUBLESHOOTING.md) — Fixes for common Windows, `.venv`, Gemini, and Ollama issues.
